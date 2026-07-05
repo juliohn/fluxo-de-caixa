@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Fluxo de Caixa</string>
+
+    <string name="label_type">* Tipo</string>
+    <string name="label_amount">* Valor</string>
+    <string name="label_date">* Data</string>
+    <string name="label_description">* Descrição</string>
+
+    <string name="placeholder_select_date">Selecionar data</string>
+    <string name="placeholder_description">Digite uma descrição</string>
+
+    <string name="income">RECEITA</string>
+    <string name="expense">DESPESA</string>
+
+    <string name="btn_save">Lançar</string>
+    <string name="btn_view_entries">Ver Lançamentos</string>
+    <string name="btn_back">Voltar</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <string name="entries_title">Lançamentos</string>
+    <string name="no_entries">sem lançamentos</string>
+    <string name="cash_balance">Total em caixa: %1$s</string>
+    <string name="insert_success">Inserção realizada com sucesso!</string>
+
+    <string name="entry_amount">R$ %1$s</string>
+    <string name="entry_date">Data: %1$s</string>
+    <string name="entry_description">Descrição: %1$s</string>
+</resources>
